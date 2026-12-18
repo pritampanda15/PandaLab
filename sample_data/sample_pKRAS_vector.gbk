@@ -1,0 +1,31 @@
+LOCUS       pPandaLab_KRAS_Demo        960 bp    DNA     circular SYN 17-DEC-2026
+DEFINITION  Sample lentiviral KRAS expression plasmid for PandaLab CloneMap.
+FEATURES             Location/Qualifiers
+     promoter        20..165
+                     /label="CMV Promoter"
+     CDS             180..335
+                     /label="KRAS (WT)"
+     CDS             360..540
+                     /label="eGFP Reporter"
+     rep_origin      580..720
+                     /label="pUC ori"
+     CDS             complement(750..920)
+                     /label="AmpR"
+ORIGIN
+        1 ttaattaacg tgaccgtacg tgactgacgt agctagtcga tcgatgctag ctagtgcatc
+       61 gatcgtagct agctagctag ctagctagct agctagctag ctagctagct agctagctag
+      121 ctagctagct agctagctag ctagctagct agctagctag ctagctagcg aattcatgac
+      181 tgaatataaa cttgtggtag ttggagctgg tggcgtaggc aagagtgcct tgacgataca
+      241 gctaattcag aatcattttg tggacgaata tgatccaaca atagaggatt cctacaggaa
+      301 gcaagtagta attgatggag aaacctgtgg atcccgtacg tgactgacgt agctagtcga
+      361 tcgatgctag ctagtgcatc gatcgtagct agctagctag ctagctagct agctagctag
+      421 ctagctagct agctagctag ctagctagct agctagctag ctagctagct agctagctag
+      481 ctagctagcc tcgagcgtac gtgactgacg tagctagtcg atcgatgcta gctagtgcat
+      541 cgatcgtagc tagctagcta gctagctagc tagctagcta gctagctagc tagctagcta
+      601 gctagctagc tagctagcta gctagctagc tagctagcta gctagctagc gcggccgccg
+      661 tacgtgactg acgtagctag tcgatcgatg ctagctagtg catcgatcgt agctagctag
+      721 ctagctagct agctagctag ctagctagct agctagctag ctagctagct agctagctag
+      781 ctagctagct agctagctag ctagctagct agcaagcttc gtacgtgact gacgtagcta
+      841 gtcgatcgat gctagctagt gcatcgatcg tagctagcta gctagctagc tagctagcta
+      901 gctagctagc tagctagcta gctagctagc tagctagcta gctagctagc tagctagcta
+//

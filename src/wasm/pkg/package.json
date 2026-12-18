@@ -1,0 +1,17 @@
+{
+  "name": "wetmap-core",
+  "type": "module",
+  "description": "WetMap high-performance numerical kernels compiled to WebAssembly via wasm-bindgen",
+  "version": "0.1.0",
+  "license": "MIT",
+  "files": [
+    "wetmap_core_bg.wasm",
+    "wetmap_core.js",
+    "wetmap_core.d.ts"
+  ],
+  "main": "wetmap_core.js",
+  "types": "wetmap_core.d.ts",
+  "sideEffects": [
+    "./snippets/*"
+  ]
+}

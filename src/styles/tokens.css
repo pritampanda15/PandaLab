@@ -1,0 +1,100 @@
+:root {
+  /* Apple Studio Light Chrome */
+  --bg-app: #f5f5f7;
+  --bg-surface: #ffffff;
+  --bg-sidebar: #fbfbfd;
+  --bg-toolbar: rgba(251, 251, 253, 0.84);
+  --bg-subtle: #efeff4;
+  --bg-control: #e8e8ed;
+  --bg-hover: rgba(0, 0, 0, 0.04);
+  --bg-active: rgba(0, 0, 0, 0.07);
+
+  --text-primary: #1d1d1f;
+  --text-secondary: #515154;
+  --text-tertiary: #6e6e73;
+
+  --border-hairline: rgba(0, 0, 0, 0.08);
+  --border-medium: rgba(0, 0, 0, 0.14);
+  --border-strong: rgba(0, 0, 0, 0.22);
+
+  --accent: #0071e3;
+  --accent-hover: #0077ed;
+  --accent-soft: rgba(0, 113, 227, 0.1);
+  --accent-ring: rgba(0, 113, 227, 0.35);
+
+  --status-ok: #008970;
+  --status-ok-soft: rgba(0, 160, 135, 0.12);
+  --status-warn: #b45309;
+  --status-warn-soft: rgba(243, 155, 127, 0.22);
+  --status-err: #c93723;
+  --status-err-soft: rgba(230, 75, 53, 0.12);
+
+  /* Official Nature Portfolio (NPG) Publication Palette */
+  --npg-blue: #4dbbd5;
+  --npg-red: #e64b35;
+  --npg-teal: #00a087;
+  --npg-navy: #3c5488;
+  --npg-orange: #f39b7f;
+  --npg-charcoal: #424242;
+  --npg-dark: #3d1b24;
+
+  /* Print Plate (Always pure white for publication accuracy) */
+  --paper-bg: #ffffff;
+  --paper-border: rgba(0, 0, 0, 0.1);
+  --paper-shadow: 0 1px 2px rgba(0, 0, 0, 0.04), 0 12px 32px rgba(0, 0, 0, 0.06);
+
+  /* Surfaces & Radii */
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.07), 0 1px 3px rgba(0, 0, 0, 0.04);
+  --shadow-lg: 0 12px 36px rgba(0, 0, 0, 0.12), 0 2px 6px rgba(0, 0, 0, 0.05);
+
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 18px;
+
+  /* Typography */
+  --font-ui: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Inter", system-ui, sans-serif;
+  --font-mono: "SF Mono", "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  --font-figure: Helvetica, Arial, sans-serif;
+  --font-seq: Courier, "Courier New", monospace;
+
+  /* Motion */
+  --ease-apple: cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+[data-theme="dark"] {
+  --bg-app: #121214;
+  --bg-surface: #1c1c1f;
+  --bg-sidebar: #17171a;
+  --bg-toolbar: rgba(24, 24, 27, 0.84);
+  --bg-subtle: #242428;
+  --bg-control: #2c2c31;
+  --bg-hover: rgba(255, 255, 255, 0.06);
+  --bg-active: rgba(255, 255, 255, 0.1);
+
+  --text-primary: #f5f5f7;
+  --text-secondary: #a1a1a6;
+  --text-tertiary: #7d7d85;
+
+  --border-hairline: rgba(255, 255, 255, 0.09);
+  --border-medium: rgba(255, 255, 255, 0.15);
+  --border-strong: rgba(255, 255, 255, 0.24);
+
+  --accent: #2997ff;
+  --accent-hover: #47a6ff;
+  --accent-soft: rgba(41, 151, 255, 0.15);
+  --accent-ring: rgba(41, 151, 255, 0.45);
+
+  --status-ok: #34d399;
+  --status-ok-soft: rgba(0, 160, 135, 0.2);
+  --status-warn: #f39b7f;
+  --status-warn-soft: rgba(243, 155, 127, 0.2);
+  --status-err: #ff6959;
+  --status-err-soft: rgba(230, 75, 53, 0.2);
+
+  --paper-shadow: 0 2px 6px rgba(0, 0, 0, 0.3), 0 18px 44px rgba(0, 0, 0, 0.45);
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.24);
+  --shadow-md: 0 6px 20px rgba(0, 0, 0, 0.34);
+  --shadow-lg: 0 16px 44px rgba(0, 0, 0, 0.5);
+}

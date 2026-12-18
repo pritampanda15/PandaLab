@@ -1,0 +1,47 @@
+{
+  "name": "pandalab",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "PandaLab — Open-source experimental biology & chemistry suite with Nature-grade publication vector export",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "wasm:build": "cd rust/wetmap-core && wasm-pack build --target web --out-dir ../../src/wasm/pkg",
+    "wasm:test": "cd rust/wetmap-core && cargo test",
+    "cli": "tsx cli/pandalab.ts",
+    "tauri": "tauri",
+    "tauri:dev": "tauri dev",
+    "tauri:build": "tauri build"
+  },
+  "dependencies": {
+    "fast-xml-parser": "^5.12.1",
+    "jspdf": "^3.0.1",
+    "lucide-react": "^0.511.0",
+    "motion": "^12.15.0",
+    "openchemlib": "^9.26.0",
+    "pako": "^3.0.3",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "svg2pdf.js": "^2.5.0",
+    "umap-js": "^1.4.0",
+    "utif2": "^4.1.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.8",
+    "@tauri-apps/cli": "^2.13.1",
+    "@types/pako": "^2.0.4",
+    "@types/react": "^19.1.6",
+    "@types/react-dom": "^19.1.5",
+    "@vitejs/plugin-react": "^4.5.2",
+    "jsdom": "^26.1.0",
+    "tailwindcss": "^4.1.8",
+    "tsx": "^4.23.16",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5",
+    "vitest": "^3.1.4"
+  }
+}

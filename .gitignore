@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Production build
+dist/
+
+# TypeScript build info
+tsconfig.tsbuildinfo
+
+# Rust / Tauri build artifacts (NOTE: src/wasm/pkg/ is intentionally committed for CI & GitHub Pages)
+rust/wetmap-core/target/
+src-tauri/target/
+
+# Local environment & logs
+.env
+.env.*
+*.log
+npm-debug.log*
+.DS_Store
+.vscode/
+.idea/
+coverage/
